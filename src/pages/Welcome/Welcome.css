@@ -1,0 +1,36 @@
+.welcome-page {
+  height: var(--mobile-height);
+ 
+  display: flex;
+  align-items: flex-end;
+}
+
+.welcome-content {
+  width: 100%;
+
+    padding: 30px 24px 40px;
+}
+
+.welcome-content h1 {
+  font-size: 30px;
+
+  font-weight: 700;
+
+  color: var(--text-color);
+
+  margin-bottom: 18px;
+}
+
+.welcome-content p {
+  font-size: 18px;
+
+  color: #666;
+
+  line-height: 28px;
+
+  margin-bottom: 32px;
+}
+
+.welcome-content button:first-of-type {
+  margin-bottom: 12px;
+}

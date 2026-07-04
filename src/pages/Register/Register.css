@@ -1,0 +1,52 @@
+.register-page {
+  padding: 20px 24px 30px;
+  height: calc(var(--mobile-height) - 60px);
+display: flex;
+flex-direction: column;
+}
+
+.register-page h1 {
+  font-size: 28px;
+
+  font-weight: 700;
+
+  margin-bottom: 28px;
+
+  color: var(--text-color);
+}
+
+.radio-group {
+  margin: 22px 0;
+}
+
+.radio-group p {
+  margin-bottom: 12px;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+.radio-group span {
+  color: red;
+}
+
+.radio-group label {
+  margin-right: 20px;
+
+  font-size: 15px;
+}
+
+.radio-group input {
+  margin-right: 6px;
+}
+
+.register-page form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.submit-button {
+  margin-top: auto;
+}

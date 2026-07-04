@@ -1,0 +1,29 @@
+.page-header {
+  height: var(--header-height);
+
+  display: flex;
+  align-items: center;
+
+  background: var(--white);
+
+  padding: 0 20px;
+
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.back-button {
+  border: none;
+  background: transparent;
+
+  font-size: 22px;
+
+  cursor: pointer;
+
+  margin-right: 12px;
+}
+
+.page-header h2 {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-color);
+}
